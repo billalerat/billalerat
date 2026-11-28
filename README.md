@@ -18,7 +18,7 @@ Olist doit-il miser sur l'acquisition, la rétention ou la qualité de service ?
 
 *SQL · DuckDB · cohortes · RFM*
 
-### Telco - Réduire le départ des clients
+### [Telco - Réduire le départ des clients](https://github.com/billalerat/telco-churn-prediction)
 
 Quels clients contacter en priorité pour limiter le départ ? Modèle de prédiction et scénario chiffré : cibler 20 % des clients, classés par risque, atteint près de la moitié des partants.
 
